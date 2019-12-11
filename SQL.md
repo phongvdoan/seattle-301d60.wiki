@@ -7,7 +7,7 @@
 * SQLite
 * MySQL
 * Postgres
-* Oravle and Microsoft SQL
+* Oracle and Microsoft SQL
 ## SELECT
 * Retrieve data from a SQL database
 * AKA queries
